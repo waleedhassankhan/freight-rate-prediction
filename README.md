@@ -4,6 +4,8 @@ Predicts `posted_rate` for 12,000 loads from November and December 2025, using 4
 
 **Result:** 1.2% median error and $88 mean absolute error, averaged over three tests on future months. See [report.docx](report.docx) for the full validation write-up.
 
+**Video:** [2-minute captioned walkthrough](video/walkthrough.mp4) of the findings, validation, results and key code (no audio).
+
 ## Run it
 
 Developed with Python 3.12.
@@ -38,3 +40,4 @@ python -m pytest        # tests
 | `predict.py` | Final training and predictions |
 | `make_report.py` | Report and its figures |
 | `score.py` | Provided scorer, unchanged |
+| `video/walkthrough.mp4` | Captioned walkthrough |
